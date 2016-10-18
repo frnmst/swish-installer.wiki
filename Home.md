@@ -41,8 +41,8 @@ All the following resources are needed to build a **complete** installation of
 
 - [Rserve sandbox](https://github.com/JanWielemaker/rserve-sandbox)
   - A docker image that enables to use R in a secure way.
-  - The [modified](https://github.com/frnmst/rserve-sandbox) version by 
-    [Franco masotti](https://github.com/frnmst) 
+  - The [modified](https://github.com/frnmst/rserve-sandbox/tree/distro-package) 
+    version by [Franco masotti](https://github.com/frnmst) is used here.
 
 - [Rserve client](https://github.com/JanWielemaker/rserve_client)
   - Useful to get access to Rserve sandbox.
