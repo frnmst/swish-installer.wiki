@@ -18,8 +18,27 @@ A copy of the license is included in the file "LICENSE".
   install [Cplint](https://github.com/friguzzi/cplint) 
   [on SWISH](https://github.com/friguzzi/swish)
 
-- Since the installation procedure of the whole system can be complex, a well 
-  organized wiki is better than sparse README files.
+- The installation procedure of the whole system can be complex, 
+  so a well organized wiki is better than sparse README files.
+
+## Terminology used in this wiki
+
+In order to understand this wiki correctly some terminology used here must be 
+explained.
+
+### Commands
+
+`#` means that the command must be executed by `root`.
+`$` means that the command must be executed by the current user.
+
+### Directory listings 
+
+When you see something like the following, it represents a directory listing of 
+the first named directory:
+
+    common
+    ├── rserve-sandbox
+    └── swish
 
 ## Resources
 
@@ -42,7 +61,7 @@ All the following resources are needed to build a **complete** installation of
 - [Rserve sandbox](https://github.com/JanWielemaker/rserve-sandbox)
   - A docker image that enables to use R in a secure way.
   - The [modified](https://github.com/frnmst/rserve-sandbox/tree/distro-package) 
-    version by [Franco masotti](https://github.com/frnmst) is used here.
+    version by [Franco Masotti](https://github.com/frnmst) is used here.
 
 - [Rserve client](https://github.com/JanWielemaker/rserve_client)
   - Useful to get access to Rserve sandbox.
