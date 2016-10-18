@@ -29,6 +29,7 @@ explained.
 ### Commands
 
 `#` means that the command must be executed by `root`.
+
 `$` means that the command must be executed by the current user.
 
 ### Directory listings 
