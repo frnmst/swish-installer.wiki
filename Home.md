@@ -17,7 +17,7 @@ A copy of the license is included in the file "LICENSE".
   and creation of serveral packages and helpers in order to 
   install [Cplint](https://github.com/friguzzi/cplint) 
   [on SWISH](https://github.com/friguzzi/swish) and the "vanilla" version of 
-  [SWISH](https://github.com/SWI-Prolog/swish),
+  [SWISH](https://github.com/SWI-Prolog/swish).
 
 - The installation procedure of the whole system can be complex, 
   so a well organized wiki is better than sparse README files.
