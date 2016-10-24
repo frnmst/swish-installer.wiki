@@ -1,7 +1,7 @@
 <!--
 Home.md
 
-This file is part of cplint-installer wiki.
+This file is part of swish-installer wiki.
 
 Copyright (C) 2016 frnmst (Franco Masotti) <franco.masotti@student.unife.it>
 Permission is granted to copy, distribute and/or modify this document
@@ -16,7 +16,8 @@ A copy of the license is included in the file "LICENSE".
 - The purpose of this repository is to handle the installation 
   and creation of serveral packages and helpers in order to 
   install [Cplint](https://github.com/friguzzi/cplint) 
-  [on SWISH](https://github.com/friguzzi/swish)
+  [on SWISH](https://github.com/friguzzi/swish) and the "vanilla" version of 
+  [SWISH](https://github.com/SWI-Prolog/swish),
 
 - The installation procedure of the whole system can be complex, 
   so a well organized wiki is better than sparse README files.
@@ -39,7 +40,8 @@ the first named directory:
 
     common
     ├── rserve-sandbox
-    └── swish
+    ├── swish
+    └── swish-cplint
 
 ## Resources
 
@@ -55,6 +57,9 @@ All the following resources are needed to build a **complete** installation of
   - A web browser interface for SWI Prolog for sharing code.
   - The [modified](https://github.com/friguzzi/swish) version by 
     [Fabrizio Riguzzi](https://github.com/friguzzi) is used here.
+  - The "vanilla" SWISH package is also provided here. This is a simplified 
+    version of the Cplint on SWISH package (i.e: it does not have extra 
+    components).
 
 - [Cplint](https://github.com/friguzzi/cplint)
   - A suite of programs for reasoning with probabilistic logic programs.
