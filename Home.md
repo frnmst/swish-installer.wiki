@@ -57,9 +57,9 @@ All the following resources are needed to build a **complete** installation of
   - A web browser interface for SWI Prolog for sharing code.
   - The [modified](https://github.com/friguzzi/swish) version by 
     [Fabrizio Riguzzi](https://github.com/friguzzi) is used here.
-  - The "vanilla" SWISH package is also provided here. This is a simplified 
-    version of the Cplint on SWISH package (i.e: it does not have extra 
-    components).
+  - The ["vanilla" SWISH](https://github.com/SWI-Prolog/swish) package is also 
+    provided here. This is a simplified version of the Cplint on SWISH package 
+    (i.e: it does not have extra components).
 
 - [Cplint](https://github.com/friguzzi/cplint)
   - A suite of programs for reasoning with probabilistic logic programs.
